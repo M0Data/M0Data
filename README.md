@@ -1,6 +1,6 @@
 # Hi, I’m **Moyinoluwa Odumewu** 👋
  
-**Sales Analyst at ISN Medical | Data & Business Analyst | Lagos, Nigeria**
+**Sales Operations Analyst at ISN Medical | Data & Business Analyst | Lagos, Nigeria**
  
 ## What I Do
  
@@ -18,7 +18,7 @@ Ultimately, my mission is to **bridge the gap between data and business decision
  
 ## What I’m Doing Now
  
-As a **Sales Analyst at ISN Medical**, I:
+As a **Sales Operations Analyst at ISN Medical**, I:
  
 - Build and maintain **automated Excel dashboards** (Power Query, Power Pivot, PivotTables) that track field-team KPIs and progress against sales targets.
 - Produce **daily and periodic performance reports** and trend analyses for management.
