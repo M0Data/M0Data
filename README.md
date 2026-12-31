@@ -1,83 +1,97 @@
-# Hi, I’m **Moyin Odumewu**
-
-I’m a **Data Analyst** with **2+ years of experience** delivering **data analysis, business intelligence, reporting, and dashboard insights** that support data-driven decision-making across operations, customers, and revenue performance.
-
-I specialize in **SQL, Excel, Power BI, and Python**, working across the full analytics lifecycle including **data collection, data cleaning, data transformation, ETL processes, KPI monitoring, trend analysis, dashboard development, and performance reporting**.
-
-My work focuses on transforming complex datasets into **clear business insights, operational intelligence, and executive-ready reports** that improve efficiency, accuracy, and strategic planning. I have analyzed **thousands of records**, built **interactive BI dashboards**, reduced reporting errors, and improved reporting efficiency—ensuring stakeholders can confidently act on reliable data.
-
-I’m particularly interested in **business intelligence, product analytics, customer analytics, and performance optimization**, and I enjoy collaborating with cross-functional teams to translate business questions into **structured analysis, measurable KPIs, and actionable recommendations**. My long-term goal is to grow into a **Senior Data Analyst or Business Intelligence Analyst** role within a global, data-driven organization.
-
+# Hi, I’m **Moyinoluwa Odumewu** 👋
+ 
+**Sales Analyst at ISN Medical | Data & Business Analyst | Lagos, Nigeria**
+ 
+## What I Do
+ 
+I help companies and businesses make better decisions using **actionable data insights**, without losing sight of the business objective and measurable outcomes.
+ 
+## How I Do It
+ 
+I combine **analytical thinking, technical skills and business understanding** to identify trends, uncover performance gaps, solve problems and translate complex data into practical recommendations.
+ 
+## My Mission
+ 
+Ultimately, my mission is to **bridge the gap between data and business decisions**, helping organisations turn information into measurable business value.
+ 
 ---
-
-## Education
-
-- **Bachelor of Science (B.Sc.) in Marine Biology**  
-  _University of Lagos, Akoka, Lagos_ — **October 2021**
-
-- **Certificate in Data Analysis**  
-  _IJAN Africa, Lagos_ — **January 2025**  
-  *Advanced Excel, SQL, Python, Power BI, Data Visualization*
-
+ 
+## What I’m Doing Now
+ 
+As a **Sales Analyst at ISN Medical**, I:
+ 
+- Build and maintain **automated Excel dashboards** (Power Query, Power Pivot, PivotTables) that track field-team KPIs and progress against sales targets.
+- Produce **daily and periodic performance reports** and trend analyses for management.
+- Collect, clean and validate sales and field activity data using **Microsoft Dynamics 365 and Senri CRM**.
+- Use sales data analysis and market assessment to **support sales performance** and marketing decisions.
+- Collaborate with **Sales, Finance, Sales Administration, Marketing and Operations** to improve reporting processes and data quality.
+ 
 ---
-
-## Core Competencies
-
-- Data Analysis & Business Intelligence  
-- KPI Tracking, Performance Monitoring & Reporting  
-- Customer Analytics, Retention & Trend Analysis  
-- Dashboard Development & Data Visualization  
-- SQL Querying & Data Exploration  
-- Data Cleaning, Transformation & Validation  
-- ETL Processes & Dataset Preparation  
-- Stakeholder Reporting & Insight Communication  
-- Operational Analytics & Decision Support  
-
+ 
+## Previous Experience
+ 
+**Strategic Data Analyst, Ebo, Corp** (Remote, USA) · April 2025 – March 2026
+ 
+Joined as a Data Analyst Intern and was promoted within three months.
+ 
+- Reduced manual reporting time by **30%** through automated Excel and Power BI reporting.
+- Validated **2,500+ records weekly** within a **60,000+ record dataset**.
+- Delivered executive-level reports and trained stakeholders on dashboards and KPIs.
+ 
 ---
-
+ 
 ## Technical Skills
-
+ 
 | Category | Tools & Expertise |
 |-----------|------------------|
-| **Business Intelligence & Visualization** | Power BI, Excel, Power Query, Dashboard Design, KPI Reporting |
-| **Data Analysis & Querying** | SQL (Joins, Aggregations, Filtering), Python (Pandas, NumPy, Matplotlib) |
-| **Data Processing & Management** | Data Cleaning, Transformation, Validation, ETL Workflows |
-| **Analytics & Statistics** | Descriptive Statistics, Trend Analysis, Performance Metrics |
-| **Reporting & Communication** | Insight Storytelling, Stakeholder Reporting, Business Documentation |
-
+| **Business Intelligence** | Power BI (DAX, Data Modelling), Dashboard Design, KPI Reporting |
+| **Spreadsheets** | Advanced Excel, Power Query, Power Pivot, PivotTables |
+| **Data Querying & Programming** | SQL, Python (Pandas, NumPy, Matplotlib) |
+| **Data Management** | Data Cleaning, Validation, ETL, Microsoft Dynamics 365, Senri CRM |
+| **Analysis** | Trend Analysis, Exploratory Data Analysis, Performance Analysis, Demand Forecasting |
+| **Communication** | Data Storytelling, Stakeholder Reporting, Cross-Functional Collaboration |
+ 
 ---
-
-## Featured Data Analytics & BI Projects
-
-### 🔹 [Retail Sales & Revenue Dashboard](https://github.com/M0Data/Retail-Sales-and-Revenue-Dashboard)
-- Performed **sales data analysis and revenue trend reporting** across product categories.  
-- Built an **interactive business intelligence dashboard** highlighting **profitability, customer segments, and performance KPIs**.
-
-### 🔹 [Subscription & Customer Behavior Analytics](https://github.com/M0Data/Subscription-and-Customer-Behavior-Analytics)
-- Conducted **customer analytics, churn analysis, and retention trend evaluation** using SQL and BI tools.  
-- Delivered **data-driven insights** supporting **pricing optimization, lifecycle management, and revenue growth**.
-
+ 
+## Featured Projects
+ 
+### 🔹 [Customer Demand Intelligence & Revenue Optimisation](https://github.com/M0Data/Customer-Demand-Intelligence-System)
+- Analysed **2,000+ transactions across 5 branches** and found recurring stock shortages on high-demand products.
+- Identified a **potential ₦35M+ revenue opportunity** and recommended inventory optimisation strategies.
+ 
 ### 🔹 [Customer Support & Sales Operations Dashboard](https://github.com/M0Data/Customer-Support-and-Sales-Operations-Analysis)
-- Developed a **call-center performance and operational analytics dashboard** tracking **call volume, resolution rate, agent productivity, and customer satisfaction**.  
-- Identified **service inefficiencies and performance gaps** to support **operational improvement and decision-making**.
-
+- Analysed **5,000+ customer interactions across 8 agents** in an interactive Power BI dashboard.
+- Identified service bottlenecks and recommended workforce planning and service improvements.
+ 
+### 🔹 [Customer Financial Analysis Dashboard](https://github.com/M0Data/Customer-Financial-Analysis)
+- Analysed financial data for **2,000 customers** and tracked financial performance indicators.
+- Recommended card renewal campaigns and retention actions.
+ 
+### 🔹 [Retail Sales & Revenue Dashboard](https://github.com/M0Data/Retail-Sales-and-Revenue-Dashboard)
+- Analysed sales and revenue trends across product categories.
+- Built an interactive dashboard highlighting profitability, customer segments and KPIs.
+ 
+### 🔹 [Subscription & Customer Behaviour Analytics](https://github.com/M0Data/Subscription-and-Customer-Behavior-Analytics)
+- Evaluated churn and retention trends using SQL and BI tools.
+- Delivered insights on pricing, customer lifecycle management and revenue growth.
+ 
 ### 🔹 [Web Traffic & Conversion Analysis](https://github.com/M0Data/Comprehensive-Web-Traffic-Analysis)
-- Analyzed **user engagement, traffic sources, and conversion behavior** to evaluate **marketing and performance effectiveness**.  
-- Highlighted **high-impact channels and optimization opportunities** for improved ROI and growth.
-
+- Analysed user engagement, traffic sources and conversion behaviour.
+- Highlighted high-impact channels and optimisation opportunities.
+ 
 ---
-
-## Key Achievements
-
-- Delivered **business intelligence dashboards** that improved **reporting efficiency and decision clarity**.  
-- Transformed complex datasets into **actionable insights for operational and strategic planning**.  
-- Supported **data-driven performance monitoring, KPI tracking, and reporting automation**.  
-
+ 
+## Education & Certifications
+ 
+- **B.Sc. Marine Biology**, University of Lagos (2021)
+- **Data Analytics Professional Certificate**, IJAN Africa (2024)
+- **Data Analytics Bootcamp Certificate**, TechCrush (June 2026)
+ 
 ---
-
+ 
 ## Let’s Connect
-
-- **LinkedIn:** https://www.linkedin.com/in/moyin-odumewu  
-- **Portfolio:** https://m0data.github.io/MoyinOdumewu.github.io/  
-- **Email:** odumewumoyin@gmail.com  
-- **Location:** Lagos, Nigeria  
+ 
+- **LinkedIn:** [linkedin.com/in/moyin-odumewu](https://www.linkedin.com/in/moyin-odumewu)
+- **Portfolio:** [m0data.github.io/MoyinOdumewu.github.io](https://m0data.github.io/MoyinOdumewu.github.io/)
+- **Email:** odumewumoyin@gmail.com
+ 
